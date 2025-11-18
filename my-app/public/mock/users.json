@@ -1,0 +1,51 @@
+[
+  {
+    "id": "admin-1",
+    "email": "admin@example.com",
+    "password": "admin123",
+    "role": "admin",
+    "name": "Admin User"
+  },
+  {
+    "id": "user-1",
+    "email": "user@example.com",
+    "password": "user123",
+    "role": "user",
+    "name": "John Doe"
+  },
+  {
+    "id": "user-2",
+    "email": "jane@example.com",
+    "password": "jane123",
+    "role": "user",
+    "name": "Jane Smith"
+  },
+  {
+    "id": "user-3",
+    "email": "mike@example.com",
+    "password": "mike123",
+    "role": "user",
+    "name": "Mike Johnson"
+  },
+  {
+    "id": "user-4",
+    "email": "sarah@example.com",
+    "password": "sarah123",
+    "role": "user",
+    "name": "Sarah Williams"
+  },
+  {
+    "id": "user-5",
+    "email": "david@example.com",
+    "password": "david123",
+    "role": "user",
+    "name": "David Brown"
+  },
+  {
+    "id": "admin-2",
+    "email": "admin2@example.com",
+    "password": "admin123",
+    "role": "admin",
+    "name": "Admin Manager"
+  }
+]
